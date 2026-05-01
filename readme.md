@@ -1,9 +1,3 @@
-Your content is good — just needed **clean Markdown formatting fixes** (mainly code blocks, spacing, and structure).
-
-👉 Copy-paste this directly as your final `README.md`:
-
----
-
 ```markdown
 # AI Scheduling Agent
 
@@ -303,14 +297,4 @@ This project demonstrates how to build a practical AI scheduling agent by combin
 The system is designed to be simple, explainable, and extensible.
 
 ````
-
----
-
-# ✅ What I fixed
-
-- Proper code block formatting  
-- Removed broken triple backticks  
-- Fixed spacing and headings  
-- Corrected `__pycache__`  
-- Clean GitHub rendering  
 
